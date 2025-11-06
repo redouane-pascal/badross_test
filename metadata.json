@@ -1,0 +1,5 @@
+{
+  "name": "Calculateur de Différence de Dates",
+  "description": "Une application simple pour calculer la durée entre deux dates en années, mois et jours.",
+  "requestFramePermissions": []
+}
